@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html >
+<head>
+  
+  <title>Account Deactivation Form</title>
+</head>
+<style>
+    h2{
+        text-align: center; font-family: Verdana, Geneva, Tahoma, sans-serif;
+        background-color: aquamarine
+    }
+    form{
+        text-align: center;font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+    body{background: aqua;  border: radius 40px; 
+    }
+</style>
+<body>
+  <h2> insta Account Deactivation Form</h2>
+  <form action="/deactivate" method="post">
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username" required><br><br>
+
+    <label for="reason">Reason for Deactivation:</label><br>
+    <select id="reason" name="reason" required>
+      <option value="">--Please choose an option--</option>
+      <option value="privacy">Privacy concerns</option>
+      <option value="not_useful">Not useful</option>
+      <option value="too_many_emails">Too many emails</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <label for="comments">Additional Comments :</label><br>
+    <textarea id="comments" name="comments" rows="4" cols="40"></textarea><br><br>
+
+    <input type="checkbox" id="confirm" name="confirm" required>
+    <label for="confirm">I understand that deactivating my account is irreversible.</label><br><br>
+
+    <input type="submit" value="Deactivate Account">
+  </form>
+</body>
+</html>

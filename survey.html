@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title>Favorite Company Survey</title>
+  <style>
+    body {
+  background: linear-gradient(135deg, #c1dfc4 0%, #deecdd 100%);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  margin-top: 30px;
+  color: #333;
+}
+form {
+  background: #fff;
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 35px 25px 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 28px 0 rgba(39,139,80,.1);
+}
+.form-control {
+  margin-bottom: 23px;
+  text-align: left;
+}
+.form-control label {
+  display: block;
+  margin-bottom: 9px;
+  color: #254f36;
+  font-weight: bold;
+}
+.form-control input, .form-control textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bcdbb4;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+.form-control textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+.form-control input[type="radio"] {
+  width: auto;
+  margin-right: 6px;
+}
+button[type="submit"] {
+  background-color: #4caf50;
+  color: #fff;
+  padding: 12px 0;
+  width: 100%;
+  border: none;
+  border-radius: 4px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+button[type="submit"]:hover {
+  background-color: #388e3c;
+}
+
+  </style>
+</head>
+<body>
+  <h1>Favorite Company Survey</h1>
+  <form>
+    <div class="form-control">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required />
+    </div>
+    <div class="form-control">
+      <label for="company">Which company do you like most?</label>
+      <input type="text" id="company" name="company" placeholder="Type the company name" required />
+    </div>
+    <div class="form-control">
+      <label>Why do you like this company?</label>
+      <textarea name="reason" id="reason" placeholder="Share your reasons" required></textarea>
+    </div>
+    <div class="form-control">
+      <label>Would you recommend this company?</label>
+      <label><input type="radio" name="recommend" value="yes">Yes</label>
+      <label><input type="radio" name="recommend" value="no">No</label>
+      <label><input type="radio" name="recommend" value="maybe">Maybe</label>
+    </div>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

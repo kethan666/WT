@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Management Table</title>
+    <style>
+        body{
+            background-color:rgb(34, 51, 94);
+        }
+        table {
+            margin: auto;
+            width: 97%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            border: 1px solid white;
+        }
+        th{
+            border: 1px solid white;
+            padding: 20px;
+            text-align: center;
+            white-space: nowrap; 
+        }
+        .id {
+            width:10%;border:1px solid rgb(19, 15, 48);background-color: rgb(19, 15, 48);color:white
+        }
+        .image{
+            text-align: left;border:1px solid rgb(19, 15, 48);background-color: rgb(19, 15, 48);color:white
+        }
+        .title {
+            background-color: rgb(19, 15, 48);border:1px solid rgb(19, 15, 48);color:white
+        }
+        td{
+            border: 1px solid white;
+            background-color:lightgray;
+            color: black;
+            text-align: center;
+            padding: 10px;
+            white-space: nowrap; 
+        }
+        .ID {
+            border:1px solid rgb(11, 10, 22);background-color: rgb(11, 10, 22);color:white
+        }
+        .price {
+            border:1px solid rgb(11, 10, 22);background-color: rgb(11, 10, 22);color:green;
+        }
+        .rate {
+            border:1px solid rgb(11, 10, 22);background-color: rgb(11, 10, 22);color:goldenrod
+        }
+        .IDS {
+            border:1px solid rgb(19, 15, 48);background-color: rgb(19, 15, 48);color:white
+        }
+        .prices {
+            border:1px solid rgb(19, 15, 48);background-color: rgb(19, 15, 48);color:green
+        }
+        .rates {
+            border:1px solid rgb(19, 15, 48);background-color: rgb(19, 15, 48);color:goldenrod
+        }
+        button {
+            background-color: blue;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .del{
+            background-color: red; color: white;border-radius: 5px; margin-left:2px;cursor:pointer;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <p style="color: white;">YOU ARE HERE ><span style="color: blue;">App &gt; Ecommerce &gt;</span>  Management</p>
+    <p style="font-size: 30px;color: white;"> Product - Management<span style="background-color: green;color:white;font-size: 15px;margin-left: 760px;">this page is only available in Light Blue NodeJs/.NET integration</span> </p>
+<table>
+    <tr>
+        <th style="text-align: left; color: white; background-color:rgb(19, 15, 48); padding: 10px;border:1px solid rgb(34, 51, 94)"> List of Products
+            <div style="background-color: green; color: white; margin-top: 8px; padding: 5px;width:10%; border-radius: 5px;">Create Product</div><br>
+            <input type="text" placeholder="Search" style="background-color: black; float:right;width: 20%;">
+        </th>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th class="id"> id</th>
+        <th class="image"> image</th>
+        <th class="title"> title</th>
+        <th class="title"> subtitle</th>
+        <th class="id"> price(s)</th>
+        <th class="id"> rating</th>
+        <th class="title"> api</th>
+    </tr>
+
+    <tr>
+        <td class="ID"> 1 </td>
+        <td class="ID"> <img src="sneaker.jpg" alt="sneakers" width="50" height="50" style="float:left"></td>
+        <td class="ID" style="color:rgb(34, 51, 94);font-weight: bold;"> Sneakers</td>
+        <td class="ID">Comfortable sports sneakers</td>
+        <td class="price">89</td>
+        <td class="rate">4.8 ⭐</td>
+        <td class="ID">
+            <button > Edit</button>
+            <button class="del">Delete</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="IDS"> 2 </td>
+        <td class="IDS"> <img src="heels.avif" alt="heels" width="50" height="50" style="float:left"></td>
+        <td class="IDS" style="color:rgb(34, 51, 94);font-weight: bold;"> Heels</td>
+        <td class="IDS">Elegant black heels</td>
+        <td class="prices">120</td>
+        <td class="rates">4.9⭐</td>
+        <td class="IDS">
+            <button > Edit</button>
+            <button class="del">Delete</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="ID"> 3 </td>
+        <td class="ID"><img src="casualshoe.webp" alt="casual shoe" width="50" height="50" style="float:left"></td>
+        <td class="ID" style="color:rgb(34, 51, 94);font-weight: bold;"> Casual Shoe</td>
+        <td class="ID">Best for everyday use</td>
+        <td class="price">82</td>
+        <td class="rate">4.5⭐</td>
+        <td class="ID">  
+            <button > Edit</button>
+            <button class="del">Delete</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="IDS"> 4 </td>
+        <td class="IDS"> <img src="slippers.jpeg" alt="slippers" width="50" height="50" style="float:left"></td>
+        <td class="IDS" style="color:rgb(34, 51, 94);font-weight: bold;"> Slippers</td>
+        <td class="IDS">Home comfort slippers</td>
+        <td class="prices">30</td>
+        <td class="rates">4.3⭐</td>
+        <td class="IDS">
+            <button > Edit</button>
+            <button class="del">Delete</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="ID"> 5 </td>
+        <td class="ID"> <img src="loafers.avif" alt="loafers" width="50" height="50" style="float:left"></td>
+        <td class="ID" style="color:rgb(34, 51, 94);font-weight: bold;"> Loafers</td>
+        <td class="ID">Trendy brown loafers</td>
+        <td class="price">99</td>
+        <td class="rate">4.7⭐</td>
+        <td class="ID">
+            <button > Edit</button>
+            <button class="del">Delete</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="IDS"> 6 </td>
+        <td class="IDS"> <img src="bootsbrown.webp" alt="boots brown" width="50" height="50" style="float:left"></td>
+        <td class="IDS" style="color:rgb(34, 51, 94);font-weight: bold;"> Boots</td>
+        <td class="IDS">Classic brown boots</td>
+        <td class="prices">110</td>
+        <td class="rates">4.9⭐</td>
+        <td class="IDS">
+            <button > Edit</button>
+            <button class="del">Delete</button>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
